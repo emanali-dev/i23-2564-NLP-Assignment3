@@ -1,0 +1,2 @@
+Test Loss: 4.8255
+Test Perplexity: 124.65

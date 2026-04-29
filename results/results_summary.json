@@ -1,0 +1,17 @@
+{
+  "encoder": {
+    "sentiment_accuracy_test": 0.8405555555555555,
+    "verbosity_accuracy_test": 0.9797222222222223,
+    "sentiment_f1": 0.30886072638338496,
+    "verbosity_f1": 0.9790609995788847
+  },
+  "decoder": {
+    "test_loss": 4.825510034532244,
+    "test_perplexity": 124.65002799174086
+  },
+  "ablation": {
+    "rag_ppl": 124.65002799174086,
+    "norag_ppl": 65.64835252168635,
+    "ppl_improvement": -89.87533304901115
+  }
+}
